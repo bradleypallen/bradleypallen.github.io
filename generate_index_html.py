@@ -15,6 +15,7 @@ PREFIX = """<!DOCTYPE html>
 <title>Bradley P. Allen</title>
 <meta name="description" content="Bradley P. Allen — researcher, INDE Lab, University of Amsterdam. Knowledge engineering in the era of large language models.">
 <link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="resources/images/apple-touch-icon.png">
 <link rel="stylesheet" href="resources/styles.css">
 <!-- GoatCounter — lightweight, cookieless analytics; no consent banner needed -->
 <script data-goatcounter="https://bradleypallen.goatcounter.com/count"

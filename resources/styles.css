@@ -204,6 +204,5 @@ body {
   .markdown-body h1 { font-size: 1.7rem; }
   .markdown-body h2 { font-size: 1.2rem; }
 
-  .markdown-body li:has(img) { gap: 0.75rem; }
   .markdown-body li img { width: 104px; }
 }

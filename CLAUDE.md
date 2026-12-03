@@ -83,8 +83,7 @@ The only runtime dependency is `requests`. `ruff` and `mypy` are used for lintin
 - `resources/images/headshot.jpg` - Headshot, used as the CSS background beside the name
 - `resources/images/thumbs/` - ~400px-wide JPG thumbnails for Talks & Media. Slide-deck
   thumbnails are rendered from a PDF page (`qlmanage -t` + `sips -Z 400`); video ones come from
-  YouTube or the source article's `og:image`. The full-size PNGs in `resources/images/` are
-  originals the older thumbnails were cut from.
+  YouTube or the source article's `og:image`.
 - `resources/*.pdf` - The CV (`Bradley_Allen_CV.pdf`, linked from the link row) and talk slide
   decks (`Allen_<Talk>_<Year>_slides.pdf`), linked with relative paths
 - `favicon.ico` (16/32/48px) and `resources/images/apple-touch-icon.png` (180px) - Generated

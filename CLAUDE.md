@@ -17,9 +17,11 @@ The site converts Markdown to HTML using GitHub's API:
 
 `index.md` is organized as: an `#` name heading, an affiliation line, a quiet text link row
 (Email · CV · Google Scholar · ORCID · PhilPapers · GitHub · LinkedIn), then `## Background`,
-`## Research`, `## Talks & Media`, and `## Selected Publications`, closed by `---` and a
-copyright line.
+`## Research`, `## Funded Projects`, `## Talks & Media`, and `## Selected Publications`, closed
+by `---` and a copyright line.
 
+- **Funded Projects** entries are `**Title.** Role. [Funder](url), grant ID, years. Summary.` Use
+  each funder's full name (Alfred P. Sloan Foundation, John Templeton Foundation), as both require.
 - **Talks & Media** entries are list items that lead with a linked thumbnail:
   `[![alt](resources/images/thumbs/x.jpg)](url) **Title** — venue, D Month YYYY. [Slides](…)`.
   Keep them in reverse-chronological order with full dates.
